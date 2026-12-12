@@ -4,6 +4,7 @@
 > *Helping elderly people who struggle with impaired vision, faulty charging cables, and unreliable chargers.*
 
 [![Изтегли за телефон APK](https://img.shields.io/badge/ИЗТЕГЛИ_ЗА_ТЕЛЕФОН-ChargingScreen.apk-2ea44f?style=for-the-badge&logo=android&logoColor=white&labelColor=238636)](https://github.com/bobiminchev-ops/ChargingScreen/releases/latest/download/ChargingScreen.apk)
+
 [![Всички версии и код](https://img.shields.io/badge/RELEASES_%26_SOURCE-v2.0.1_ZIP-0969da?style=for-the-badge&logo=github&logoColor=white&labelColor=24292f)](https://github.com/bobiminchev-ops/ChargingScreen/releases/latest)
 
 
