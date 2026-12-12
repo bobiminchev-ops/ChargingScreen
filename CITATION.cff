@@ -3,7 +3,8 @@ message: "If you use this software, please cite it as below."
 type: software
 title: "ChargingScreen: Offline Full-Screen Battery Charging Display for Android"
 version: "2.0.2"
-date-released: "2026-12-12"
+date-released: 2026-12-12
+doi: 10.5281/zenodo.25128351
 license: MIT
 repository-code: "https://github.com/bobiminchev-ops/ChargingScreen"
 authors:
