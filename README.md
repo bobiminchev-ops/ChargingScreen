@@ -17,7 +17,6 @@
 
 [![Download Latest APK](https://img.shields.io/badge/DOWNLOAD_LATEST-v2.0.1_ANDROID_APK-2ea44f?style=for-the-badge&logo=android&logoColor=white&labelColor=238636)](https://github.com/bobiminchev-ops/ChargingScreen/releases/latest)
 
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25125380.svg)](https://doi.org/10.5281/zenodo.25125380)
 ![Platform](https://img.shields.io/badge/Platform-Android-3DDC84)
 ![Mode](https://img.shields.io/badge/Mode-100%25_Offline-brightgreen)
 ![Privacy](https://img.shields.io/badge/Ads_%26_Root-None-blue)
