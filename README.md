@@ -1,5 +1,9 @@
 # ChargingScreen v2.0.1 — Екран при зареждане / Full-Screen Offline Charging Indicator
 
+[![GitHub Downloads](https://img.shields.io/github/downloads/bobiminchev-ops/ChargingScreen/total?style=for-the-badge&logo=github&logoColor=white&label=DOWNLOADS&color=2ea44f)](https://github.com/bobiminchev-ops/ChargingScreen/releases/latest)
+
+
+
 > **В помощ на възрастните хора, борещи се със затруднено зрение, неработещи кабели и зарядни.**
 > *Helping elderly people who struggle with impaired vision, faulty charging cables, and unreliable chargers.*
 
