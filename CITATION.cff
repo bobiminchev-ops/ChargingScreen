@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+type: software
+title: "ChargingScreen: Offline Full-Screen Battery Charging Display for Android"
+version: "2.0.2"
+date-released: "2026-12-12"
+license: MIT
+repository-code: "https://github.com/bobiminchev-ops/ChargingScreen"
+authors:
+  - family-names: "Minchev"
+    given-names: "Boris G."
+    orcid: "https://orcid.org/0009-0006-5773-6651"
+    affiliation: "GTBM Labs"
+abstract: "A 100% offline, ad-free, no-root Android utility that automatically displays a large, high-visibility full-screen battery charging indicator with overheating protection, designed for elderly users."
+keywords:
+  - "Android"
+  - "accessibility"
+  - "elderly care"
+  - "battery monitor"
+  - "offline-first"
+  - "open-source software"
