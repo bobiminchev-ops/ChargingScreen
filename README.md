@@ -1,4 +1,7 @@
-# ChargingScreen v2.0.1 — Full-Screen Offline Charging Indicator
+# ChargingScreen v2.0.1 — Екран при зареждане / Full-Screen Offline Charging Indicator
+
+> **В помощ на възрастните хора, борещи се със затруднено зрение, неработещи кабели и зарядни.**
+> *Helping elderly people who struggle with impaired vision, faulty charging cables, and unreliable chargers.*
 
 [![Download Latest APK](https://img.shields.io/badge/DOWNLOAD_LATEST-v2.0.1_ANDROID_APK-2ea44f?style=for-the-badge&logo=android&logoColor=white&labelColor=238636)](https://github.com/bobiminchev-ops/ChargingScreen/releases/latest)
 
@@ -7,9 +10,9 @@
 ![Privacy](https://img.shields.io/badge/Ads_%26_Root-None-blue)
 ![License](https://img.shields.io/badge/License-MIT-lightgrey)
 
-**Български:** 100% офлайн Android приложение без реклами и без нужда от root права, което се стартира автоматично при включване на кабела за зареждане и показва голям, ясен пълноекранен индикатор за процента на батерията със защита срещу прегряване. Проектирано е да бъде максимално четливо (включително за възрастни хора) и работи надеждно на Huawei и стандартни Android смартфони.
+**Български:** Създадено в помощ на възрастните хора, които трудно виждат дребната иконка за батерията или често попадат на хлабави кабели и дефектни зарядни. **ChargingScreen** е 100% офлайн Android приложение без реклами и без нужда от root права, което се включва автоматично при подаване на ток и показва огромен, кристално ясен индикатор за зареждането (с вградена защита срещу прегряване). Така с един поглед веднага става ясно дали телефонът наистина се зарежда.
 
-**English:** 100% offline, ad-free, no-root Android utility that automatically launches when a charging cable is plugged in, displaying a large, high-visibility full-screen battery charging percentage indicator with overheating protection. Designed for effortless readability (ideal for elderly users) and reliable operation on Huawei and standard Android smartphones.
+**English:** Built to assist elderly users who struggle with impaired vision and faulty cables or chargers. **ChargingScreen** is a 100% offline, ad-free, no-root Android utility that automatically launches the moment power is connected, displaying an unmistakable, high-contrast full-screen battery charging percentage indicator with overheating protection — confirming at a single glance that the phone is actually charging.
 
 ---
 
@@ -18,7 +21,7 @@
 1. **Изтегляне / Download:** Натиснете зеления бутон горе или отворете секция **[Releases (Latest)](https://github.com/bobiminchev-ops/ChargingScreen/releases/latest)** и изтеглете **`ChargingScreen.apk`** директно на телефона.
 2. **Инсталиране / Install:** Отворете изтегления `.apk` файл и потвърдете инсталацията.
    > **Важно / Note:** Тъй като пакетът е подписан със сертификат *Android Debug* и се разпространява извън Google Play, при инсталиране Android / Play Protect ще поиска еднократно разрешение за **„Инсталиране на приложения от неизвестни източници“** (*Install unknown apps*).
-3. **Настройка на батерията (Huawei / Android):** При първо стартиране разрешете работата във фонов режим (и изключете автоматичното заспиване на приложението в настройките за батерията на Huawei), за да се включва екранът автоматично при всяко поставяне на зарядното.
+3. **Настройка за автоматично стартиране (Huawei / Android):** При първо пускане разрешете работата във фонов режим и изключете автоматичното заспиване на приложението в настройките на батерията, за да се появява екранът безотказно при всяко включване на кабела.
 
 ---
 
@@ -28,7 +31,7 @@
 | :--- | :--- |
 | `MonitorService.java` / `RestartReceiver.java` | Фоново следене за включване на зарядното и автоматично възстановяване след рестарт. |
 | `ChargeActivity.java` / `ChargeDream.java` | Пълноекранен режим при зареждане и поддръжка на Android Screen Saver (Daydream). |
-| `BatteryView.java` / `BatteryState.java` | Визуализация на процента, графиката (`charging_art.png`) и контрол на състоянието/температурата на батерията. |
+| `BatteryView.java` / `BatteryState.java` | Голяма визуализация на процента, графика (`charging_art.png`) и контрол на температурата на батерията. |
 | `BUILD.bat` / `BUILD.ps1` | Автоматично компилиране на `.apk` пакета с един клик под Windows. |
 | `TEST.bat` / `TEST.ps1` | Бързо инсталиране и тестване на свързан Android телефон. |
 
